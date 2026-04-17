@@ -9,16 +9,28 @@ dist
 # Node dependencies
 node_modules
 
+# .NET / Backend
+[Bb]in/
+[Oo]bj/
+**/[Bb]in/
+**/[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
 # Logs
 logs
 *.log
 
-# Misc
+# OS / IDE
 .DS_Store
 .fleet
 .idea
+.vscode
+Thumbs.db
 
 # Local env files
 .env
 .env.*
+!.env.production.example
 !.env.example
