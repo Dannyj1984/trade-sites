@@ -1,0 +1,49 @@
+version: '3.8'
+
+services:
+  # Nginx Proxy Manager (Reverse Proxy + SSL)
+  nginx-proxy:
+    image: 'jc21/nginx-proxy-manager:latest'
+    restart: always
+    ports:
+      - '80:80'
+      - '443:443'
+      - '81:81'
+    volumes:
+      - ./npm/data:/data
+      - ./npm/letsencrypt:/etc/letsencrypt
+    networks:
+      - production-net
+
+  # Shared Database (PostgreSQL)
+  db:
+    image: postgres:15-alpine
+    restart: always
+    environment:
+      POSTGRES_USER: ${DB_USER:-postgres}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-postgres}
+      POSTGRES_DB: ${DB_NAME:-multitenant}
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+    networks:
+      - production-net
+
+  # Shared Backend (.NET API)
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.production
+    restart: always
+    depends_on:
+      - db
+    environment:
+      - DB_CONNECTION_STRING=Host=db;Port=5432;Database=${DB_NAME:-multitenant};Username=${DB_USER:-postgres};Password=${DB_PASSWORD:-postgres}
+      - JWT_SECRET=${JWT_SECRET}
+      - SUPERADMIN_EMAIL=${SUPERADMIN_EMAIL}
+      - SUPERADMIN_PASSWORD=${SUPERADMIN_PASSWORD}
+    networks:
+      - production-net
+
+networks:
+  production-net:
+    driver: bridge

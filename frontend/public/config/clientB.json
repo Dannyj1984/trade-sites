@@ -1,0 +1,116 @@
+{
+  "tenantId": "clientB.com",
+  "siteName": "The Grid Agency",
+  "theme": {
+    "primaryColor": "#10b981",
+    "secondaryColor": "#ecfdf5",
+    "navbarType": "Centered"
+  },
+  "navigation": [
+    {
+      "label": "Home",
+      "path": "/"
+    },
+    {
+      "label": "Services",
+      "path": "/services"
+    },
+    {
+      "label": "Contact",
+      "path": "/contact"
+    }
+  ],
+  "pages": {
+    "index": {
+      "sections": [
+        {
+          "type": "Hero",
+          "title": "Next-Gen Digital Solutions",
+          "subtitle": "We build the infrastructure of tomorrow, today.",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "type": "InfoGrid",
+          "title": "Engineered for Excellence",
+          "items": [
+            {
+              "title": "High Performance",
+              "desc": "Optimized for speed and minimal latency across all edges."
+            },
+            {
+              "title": "Enterprise Security",
+              "desc": "Military-grade encryption and tenant isolation by default."
+            },
+            {
+              "title": "Global Scalability",
+              "desc": "Deploy once, scale to millions with our cloud-native stack."
+            }
+          ]
+        },
+        {
+          "type": "BackendProducts"
+        },
+        {
+          "type": "GoogleReviews",
+          "reviews": [
+            {
+              "author": "TechCorp CEO",
+              "text": "The Grid Agency delivered our MVP 3 weeks ahead of schedule. Flawless execution.",
+              "relativeTime": "1 month ago"
+            },
+            {
+              "author": "Startup Founder",
+              "text": "Best investment we made this year. The architecture is beautiful.",
+              "relativeTime": "2 weeks ago"
+            }
+          ]
+        },
+        {
+          "type": "QuickContact",
+          "title": "Start Your Project",
+          "subtitle": "Our team responds to all inquiries within 1 business day."
+        }
+      ]
+    },
+    "services": {
+      "sections": [
+        {
+          "type": "Hero",
+          "title": "Our Advanced Services",
+          "subtitle": "Scalable, secure, and performant.",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "type": "InfoGrid",
+          "title": "Core Capabilities",
+          "items": [
+            {
+              "title": "DotNet Development",
+              "desc": "Robust backends built on .NET 8."
+            },
+            {
+              "icon": "⚡",
+              "title": "Nuxt 3 Frontend",
+              "desc": "Ultra-fast, SEO-friendly user interfaces."
+            }
+          ]
+        }
+      ]
+    },
+    "contact": {
+      "sections": [
+        {
+          "type": "Hero",
+          "title": "Contact The Grid",
+          "subtitle": "Deploy your next project with us.",
+          "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200"
+        },
+        {
+          "type": "QuickContact",
+          "title": "Start a Conversation",
+          "subtitle": "Response time < 24h."
+        }
+      ]
+    }
+  }
+}

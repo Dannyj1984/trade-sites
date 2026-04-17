@@ -1,0 +1,65 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\struct.com\\204fba05-eacb-4ede-8e4e-0b47ff4fedca.jpg",
+      "PackagePath": "staticwebassets\\uploads\\struct.com\\204fba05-eacb-4ede-8e4e-0b47ff4fedca.jpg"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\struct.com\\72a3e64c-87ef-4624-9adf-027a78cd06d2.jpg",
+      "PackagePath": "staticwebassets\\uploads\\struct.com\\72a3e64c-87ef-4624-9adf-027a78cd06d2.jpg"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\struct.com\\891d67b5-fb62-45d9-bb1a-5875d6c80f35.jpg",
+      "PackagePath": "staticwebassets\\uploads\\struct.com\\891d67b5-fb62-45d9-bb1a-5875d6c80f35.jpg"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\struct.com\\d1b0ccfa-989f-43fa-9329-d70524883b1a.webp",
+      "PackagePath": "staticwebassets\\uploads\\struct.com\\d1b0ccfa-989f-43fa-9329-d70524883b1a.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\0507f369-d496-4a2f-98a0-95b8859e2245.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\0507f369-d496-4a2f-98a0-95b8859e2245.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\0f768277-c5b9-41d3-95c2-1f280d67cd2d.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\0f768277-c5b9-41d3-95c2-1f280d67cd2d.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\244d2e26-d8b0-4584-9ad5-6432e91a59f8.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\244d2e26-d8b0-4584-9ad5-6432e91a59f8.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\381aafc2-d972-421f-bb6a-a8e56ec31cd4.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\381aafc2-d972-421f-bb6a-a8e56ec31cd4.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\c02bfa52-5237-4f13-8c7f-a834dd8c92cd.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\c02bfa52-5237-4f13-8c7f-a834dd8c92cd.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\cbd274c7-e374-40fd-9f7e-26b6f471e16d.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\cbd274c7-e374-40fd-9f7e-26b6f471e16d.webp"
+    },
+    {
+      "Id": "D:\\development\\website\\backend\\wwwroot\\uploads\\thebridgecreative.co.uk\\dae75266-dff3-486f-a7aa-ead78a6bd594.webp",
+      "PackagePath": "staticwebassets\\uploads\\thebridgecreative.co.uk\\dae75266-dff3-486f-a7aa-ead78a6bd594.webp"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.SharedBackend.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.SharedBackend.props",
+      "PackagePath": "build\\SharedBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SharedBackend.props",
+      "PackagePath": "buildMultiTargeting\\SharedBackend.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.SharedBackend.props",
+      "PackagePath": "buildTransitive\\SharedBackend.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
